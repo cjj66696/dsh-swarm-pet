@@ -1,0 +1,21 @@
+{
+  "id": "fat-fish",
+  "displayName": "Q版大肥鱼",
+  "renderer": "frames2d",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://github.com/PC2005-cloud/dsh-pet",
+  "characterCredit": "社区二创 DeepSeek「大肥鱼」（鲸鱼娘）；原型「溟月」@上善无形；DeepSeek 版设计 @ZipZipPipe",
+  "frameWidth": 176,
+  "frameHeight": 184,
+  "frameMs": 125,
+  "animations": {
+    "idle": 80,
+    "thinking": 80,
+    "working": 80,
+    "review": 80,
+    "waiting": 80,
+    "done": 80,
+    "failed": 39,
+    "click": 80
+  }
+}

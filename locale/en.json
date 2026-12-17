@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Swarm pets",
+    "description": "A standalone word \"swarm\" in a user message automatically starts 1 subagent; \"zerg\" starts 10 (zerg wins when both appear). Every subagent in the session — including ones the model starts itself — is shown on the Windows desktop as a transparent, always-on-top Q-version fat-fish pet that changes animation for thinking, working, done, and error states. Pets are physical: each new one drops in from above the screen, falls under gravity, and bounces elastically off screen edges and other pets. The collision body is a small circle centered on the sprite, only one third of its former radius, so pets overlap visibly; once resting they straighten up and their feet sit flush with the top of the taskbar; the name label has no frame and sits higher; pets can rotate freely — collisions, clicks, and throws add spin, and the mouse wheel rotates a pet by hand. Drag to throw, click for a scale-bounce reaction with a short \"jing\" voice sound, or right-click to close; landing, wall hits, and pet collisions play a low-pitched bounce sound. Finished pets linger for about 15 seconds. Disabling the plugin only removes the pets: subagents and chat keep working. Every keyword trigger really spends model calls, so use it deliberately."
+  }
+}

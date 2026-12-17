@@ -1,0 +1,18 @@
+# dsh-swarm-pet bundle patch.
+# Inserts the keyword-delegation + desktop-pet plugin, and raises the shared
+# subagent activation capacity so a single "zerg" can start its 10 children at
+# the same time. The user's own profile patch layer still overrides this row.
+- insert:
+    - id: swarm-pet
+      name: dsh-swarm-pet
+      config:
+        autoSpawn: true
+        provider: spawn
+        lingerMs: 15000
+        maxPets: 30
+        overlayEnabled: true
+- id: subagent
+  name: '@deepseek-ai/dsh-subagent'
+  config:
+    maxDepth: 1
+    maxActiveSubagents: 12

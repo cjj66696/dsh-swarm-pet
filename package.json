@@ -1,0 +1,46 @@
+{
+  "name": "dsh-swarm-pet",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Keyword-driven swarm/zerg delegation plus Q版大肥鱼 desktop pets for every DSH subagent.",
+  "icon": "icon.svg",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "trigger.js",
+    "overlay.ps1",
+    "cordis.patch.yml",
+    "assets/pets/fat-fish",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "icon.svg",
+    "screenshots.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "subagent",
+    "swarm",
+    "zerg",
+    "desktop-pet",
+    "windows"
+  ],
+  "screenshots": "screenshots.json"
+}
