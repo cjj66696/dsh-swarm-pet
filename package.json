@@ -42,5 +42,13 @@
     "desktop-pet",
     "windows"
   ],
-  "screenshots": "screenshots.json"
+  "screenshots": "screenshots.json",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cjj66696/dsh-swarm-pet.git"
+  },
+  "homepage": "https://github.com/cjj66696/dsh-swarm-pet#readme",
+  "bugs": {
+    "url": "https://github.com/cjj66696/dsh-swarm-pet/issues"
+  }
 }
